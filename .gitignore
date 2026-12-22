@@ -1,0 +1,3 @@
+native/target/
+*.pdb
+*.tmp

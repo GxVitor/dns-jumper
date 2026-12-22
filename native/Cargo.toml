@@ -1,0 +1,15 @@
+[package]
+name = "dns_jumper"
+version = "0.2.0"
+edition = "2021"
+
+[lib]
+name = "dns_jumper"
+crate-type = ["cdylib"]
+
+[dependencies]
+native-tls = "0.2"
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_System_LibraryLoader",
+] }
